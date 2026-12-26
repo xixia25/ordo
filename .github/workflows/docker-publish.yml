@@ -1,0 +1,48 @@
+# Build the dual-arch Ordo image and push it to Docker Hub.
+# TerraMaster review requires Docker Hub images (ghcr.io / private
+# registries are rejected), so GitHub Actions is only the builder here.
+#
+# One-time setup by the account owner:
+#   1. Register at hub.docker.com and create a public repository "ordo".
+#   2. Docker Hub -> Account settings -> Personal access tokens:
+#      create a token with Read & Write permission.
+#   3. GitHub repo -> Settings -> Secrets and variables -> Actions:
+#      DOCKERHUB_USERNAME = your Docker Hub username
+#      DOCKERHUB_TOKEN    = the token from step 2 (never commit it)
+# Then run this workflow manually (Actions tab -> Run workflow),
+# or push a tag like v1.0.0.
+name: docker-publish
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - "v*"
+
+jobs:
+  build-and-push:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up QEMU (for arm64)
+        uses: docker/setup-qemu-action@v3
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
+
+      - name: Log in to Docker Hub
+        uses: docker/login-action@v3
+        with:
+          username: ${{ secrets.DOCKERHUB_USERNAME }}
+          password: ${{ secrets.DOCKERHUB_TOKEN }}
+
+      - name: Build and push dual-arch image
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          platforms: linux/amd64,linux/arm64
+          push: true
+          # Fixed version tag: TerraMaster compose must pin a version,
+          # not float on latest.
+          tags: ${{ secrets.DOCKERHUB_USERNAME }}/ordo:1.0.0

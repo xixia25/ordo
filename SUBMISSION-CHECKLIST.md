@@ -1,0 +1,17 @@
+# 提审清单核销（物序 1.0.0）
+- [x] 防撞车：HomeVault 已被多项目占用弃用；HomeLedger 亦被占用；「物序」公开搜索无同名应用（2026-12-22）
+- [x] 原创实现，未抄 Homebox/Wallos 代码界面；差异化：保修+账单合一、中文、企业微信/钉钉/飞书/Bark
+- [x] TOS Docker 包结构：config.ini / ordo.lang（26语言）/ ordo.svg / docker-compose.yml
+- [x] compose 规范：container_name=appid、restart unless-stopped、非 root 1000:1000、无 privileged/host 网络、端口8787、healthcheck、数据卷 /Volume1/DockerAppData/ordo/data
+- [x] 本地实测：209 项测试全过（API/类目/渠道/图标/日常/表情电器，2026-12-22），重启持久化验证；打卡对号闪烁动效统一到全部小圈后，DOM 逻辑测试与后端 6 个测试文件回归通过，未做真实浏览器点击实测
+- [x] 功能现状：器物保修、AI 月付会员与 AI API/Token 分开、订阅账单、72 个日常模板与无限自定义类目、彩色表情与电器实物小标签、11 个提醒渠道
+- [x] 图标 512 PNG + SVG；截图 3 张 1280x720 已同步 v9（assets/screenshot-1/2/3.png，为 PIL 示意图、简体字形，提审前须浏览器/真机重截）
+- [x] README 中英文、隐私政策草稿
+- [ ] 用户试用确认：单文件体验版 v3（~/workspace/your_files/ordo-demo-v3.html）已交付，用户尚未确认对号动效与整体体验，确认前不提审
+- [ ] 数据自动化阶段1（AI API 自动同步+CSV 导入）：方案已汇报，用户指出很多无法自动化、像记事本，尚未批准开工，不要默认已批准
+- [ ] Docker Hub 镜像：官方强制镜像托管 Docker Hub、ghcr.io/私有仓库直接拒审（help.terra-master.com Docker Development / Review Standards，2026-12-22 复核），GitHub Actions 只能当构建器、不能替代 Docker Hub 账号。双架构构建推送工作流已备好（.github/workflows/docker-publish.yml，amd64+arm64、固定标签 1.0.0、密钥走 GitHub Secrets）；用户注册 Docker Hub 建公开仓 ordo 并把用户名/令牌填入仓库 Secrets 后手动运行即可推送，再替换 tos-package/docker-compose.yml 中 REPLACE_WITH_DOCKERHUB_IMAGE。后端 6 个测试文件 2026-12-22 16:22 后复跑全过（209 项口径不变）
+- [ ] GitHub/Gitee 公开仓库 + Release 托管上架包（需用户账号）
+- [ ] 包签名（指南第11章，开发者私钥）与 TOSAppSelfTestingTool 自测（无真机未跑）
+- [ ] 真机 TOS 安装/启动/卸载/重启自启验证（无 TNAS 设备）
+- [ ] 隐私政策 URL、支持邮箱、官网字段（提审表单填写）
+- [ ] 原创奖励申请表（Incentive-Program 表单邮件）

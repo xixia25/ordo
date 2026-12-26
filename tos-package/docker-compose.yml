@@ -1,0 +1,24 @@
+version: "3.8"
+services:
+  ordo:
+    image: xixia25/ordo:1.0.0
+    container_name: ordo
+    restart: unless-stopped
+    volumes:
+      - /Volume1/DockerAppData/ordo/data:/app/data
+    ports:
+      - "8787:8787"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+      - PUID=1000
+      - PGID=1000
+    user: "1000:1000"
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import urllib.request;urllib.request.urlopen('http://localhost:8787/health')"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+x-app-meta:
+  web:
+    port: 8787
+    protocol: http

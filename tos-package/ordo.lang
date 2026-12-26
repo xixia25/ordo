@@ -1,0 +1,181 @@
+[zh-cn]
+name = "物序"
+auth = "熙夏"
+descript = "家庭资产、保修卡与周期账单管家：保修倒计时、日均成本、发票附件归档、续费日历、企业微信/钉钉/飞书/Telegram/Discord/Slack/ntfy到期提醒，数据只存NAS本地。"
+release_note = "1. 首次发布。"
+important = "需要从 TOS 应用中心安装并启用 DockerEngine。"
+
+[zh-hk]
+name = "物序"
+auth = "熙夏"
+descript = "家庭资产、保修卡与周期账单管家：保修倒计时、日均成本、发票附件归档、续费日历、企业微信/钉钉/飞书/Telegram/Discord/Slack/ntfy到期提醒，数据只存NAS本地。"
+release_note = "1. 首次发布。"
+important = "需要从 TOS 应用中心安装并启用 DockerEngine。"
+
+[en-us]
+name = "Ordo"
+auth = "熙夏"
+descript = "Household assets, warranty cards and recurring bills in one place: warranty countdown, daily cost, receipt attachments, renewal calendar, WeCom/Telegram/Discord/Slack/ntfy reminders. Data stays on your NAS."
+release_note = "1. 首次发布。"
+important = "需要从 TOS 应用中心安装并启用 DockerEngine。"
+
+[ko-kr]
+name = "Ordo"
+auth = "熙夏"
+descript = "Household assets, warranty cards and recurring bills in one place: warranty countdown, daily cost, receipt attachments, renewal calendar, WeCom/Telegram/Discord/Slack/ntfy reminders. Data stays on your NAS."
+release_note = "1. 首次发布。"
+important = "需要从 TOS 应用中心安装并启用 DockerEngine。"
+
+[ja-jp]
+name = "Ordo"
+auth = "熙夏"
+descript = "Household assets, warranty cards and recurring bills in one place: warranty countdown, daily cost, receipt attachments, renewal calendar, WeCom/Telegram/Discord/Slack/ntfy reminders. Data stays on your NAS."
+release_note = "1. 首次发布。"
+important = "需要从 TOS 应用中心安装并启用 DockerEngine。"
+
+[de-de]
+name = "Ordo"
+auth = "熙夏"
+descript = "Household assets, warranty cards and recurring bills in one place: warranty countdown, daily cost, receipt attachments, renewal calendar, WeCom/Telegram/Discord/Slack/ntfy reminders. Data stays on your NAS."
+release_note = "1. 首次发布。"
+important = "需要从 TOS 应用中心安装并启用 DockerEngine。"
+
+[fr-fr]
+name = "Ordo"
+auth = "熙夏"
+descript = "Household assets, warranty cards and recurring bills in one place: warranty countdown, daily cost, receipt attachments, renewal calendar, WeCom/Telegram/Discord/Slack/ntfy reminders. Data stays on your NAS."
+release_note = "1. 首次发布。"
+important = "需要从 TOS 应用中心安装并启用 DockerEngine。"
+
+[it-it]
+name = "Ordo"
+auth = "熙夏"
+descript = "Household assets, warranty cards and recurring bills in one place: warranty countdown, daily cost, receipt attachments, renewal calendar, WeCom/Telegram/Discord/Slack/ntfy reminders. Data stays on your NAS."
+release_note = "1. 首次发布。"
+important = "需要从 TOS 应用中心安装并启用 DockerEngine。"
+
+[es-es]
+name = "Ordo"
+auth = "熙夏"
+descript = "Household assets, warranty cards and recurring bills in one place: warranty countdown, daily cost, receipt attachments, renewal calendar, WeCom/Telegram/Discord/Slack/ntfy reminders. Data stays on your NAS."
+release_note = "1. 首次发布。"
+important = "需要从 TOS 应用中心安装并启用 DockerEngine。"
+
+[hu-hu]
+name = "Ordo"
+auth = "熙夏"
+descript = "Household assets, warranty cards and recurring bills in one place: warranty countdown, daily cost, receipt attachments, renewal calendar, WeCom/Telegram/Discord/Slack/ntfy reminders. Data stays on your NAS."
+release_note = "1. 首次发布。"
+important = "需要从 TOS 应用中心安装并启用 DockerEngine。"
+
+[pl-pl]
+name = "Ordo"
+auth = "熙夏"
+descript = "Household assets, warranty cards and recurring bills in one place: warranty countdown, daily cost, receipt attachments, renewal calendar, WeCom/Telegram/Discord/Slack/ntfy reminders. Data stays on your NAS."
+release_note = "1. 首次发布。"
+important = "需要从 TOS 应用中心安装并启用 DockerEngine。"
+
+[tr-tr]
+name = "Ordo"
+auth = "熙夏"
+descript = "Household assets, warranty cards and recurring bills in one place: warranty countdown, daily cost, receipt attachments, renewal calendar, WeCom/Telegram/Discord/Slack/ntfy reminders. Data stays on your NAS."
+release_note = "1. 首次发布。"
+important = "需要从 TOS 应用中心安装并启用 DockerEngine。"
+
+[ru-ru]
+name = "Ordo"
+auth = "熙夏"
+descript = "Household assets, warranty cards and recurring bills in one place: warranty countdown, daily cost, receipt attachments, renewal calendar, WeCom/Telegram/Discord/Slack/ntfy reminders. Data stays on your NAS."
+release_note = "1. 首次发布。"
+important = "需要从 TOS 应用中心安装并启用 DockerEngine。"
+
+[pt-pt]
+name = "Ordo"
+auth = "熙夏"
+descript = "Household assets, warranty cards and recurring bills in one place: warranty countdown, daily cost, receipt attachments, renewal calendar, WeCom/Telegram/Discord/Slack/ntfy reminders. Data stays on your NAS."
+release_note = "1. 首次发布。"
+important = "需要从 TOS 应用中心安装并启用 DockerEngine。"
+
+[cs-cz]
+name = "Ordo"
+auth = "熙夏"
+descript = "Household assets, warranty cards and recurring bills in one place: warranty countdown, daily cost, receipt attachments, renewal calendar, WeCom/Telegram/Discord/Slack/ntfy reminders. Data stays on your NAS."
+release_note = "1. 首次发布。"
+important = "需要从 TOS 应用中心安装并启用 DockerEngine。"
+
+[da-dk]
+name = "Ordo"
+auth = "熙夏"
+descript = "Household assets, warranty cards and recurring bills in one place: warranty countdown, daily cost, receipt attachments, renewal calendar, WeCom/Telegram/Discord/Slack/ntfy reminders. Data stays on your NAS."
+release_note = "1. 首次发布。"
+important = "需要从 TOS 应用中心安装并启用 DockerEngine。"
+
+[nl-nl]
+name = "Ordo"
+auth = "熙夏"
+descript = "Household assets, warranty cards and recurring bills in one place: warranty countdown, daily cost, receipt attachments, renewal calendar, WeCom/Telegram/Discord/Slack/ntfy reminders. Data stays on your NAS."
+release_note = "1. 首次发布。"
+important = "需要从 TOS 应用中心安装并启用 DockerEngine。"
+
+[nb-no]
+name = "Ordo"
+auth = "熙夏"
+descript = "Household assets, warranty cards and recurring bills in one place: warranty countdown, daily cost, receipt attachments, renewal calendar, WeCom/Telegram/Discord/Slack/ntfy reminders. Data stays on your NAS."
+release_note = "1. 首次发布。"
+important = "需要从 TOS 应用中心安装并启用 DockerEngine。"
+
+[sv-se]
+name = "Ordo"
+auth = "熙夏"
+descript = "Household assets, warranty cards and recurring bills in one place: warranty countdown, daily cost, receipt attachments, renewal calendar, WeCom/Telegram/Discord/Slack/ntfy reminders. Data stays on your NAS."
+release_note = "1. 首次发布。"
+important = "需要从 TOS 应用中心安装并启用 DockerEngine。"
+
+[el-gr]
+name = "Ordo"
+auth = "熙夏"
+descript = "Household assets, warranty cards and recurring bills in one place: warranty countdown, daily cost, receipt attachments, renewal calendar, WeCom/Telegram/Discord/Slack/ntfy reminders. Data stays on your NAS."
+release_note = "1. 首次发布。"
+important = "需要从 TOS 应用中心安装并启用 DockerEngine。"
+
+[ro-ro]
+name = "Ordo"
+auth = "熙夏"
+descript = "Household assets, warranty cards and recurring bills in one place: warranty countdown, daily cost, receipt attachments, renewal calendar, WeCom/Telegram/Discord/Slack/ntfy reminders. Data stays on your NAS."
+release_note = "1. 首次发布。"
+important = "需要从 TOS 应用中心安装并启用 DockerEngine。"
+
+[th-th]
+name = "Ordo"
+auth = "熙夏"
+descript = "Household assets, warranty cards and recurring bills in one place: warranty countdown, daily cost, receipt attachments, renewal calendar, WeCom/Telegram/Discord/Slack/ntfy reminders. Data stays on your NAS."
+release_note = "1. 首次发布。"
+important = "需要从 TOS 应用中心安装并启用 DockerEngine。"
+
+[vi-vn]
+name = "Ordo"
+auth = "熙夏"
+descript = "Household assets, warranty cards and recurring bills in one place: warranty countdown, daily cost, receipt attachments, renewal calendar, WeCom/Telegram/Discord/Slack/ntfy reminders. Data stays on your NAS."
+release_note = "1. 首次发布。"
+important = "需要从 TOS 应用中心安装并启用 DockerEngine。"
+
+[id-id]
+name = "Ordo"
+auth = "熙夏"
+descript = "Household assets, warranty cards and recurring bills in one place: warranty countdown, daily cost, receipt attachments, renewal calendar, WeCom/Telegram/Discord/Slack/ntfy reminders. Data stays on your NAS."
+release_note = "1. 首次发布。"
+important = "需要从 TOS 应用中心安装并启用 DockerEngine。"
+
+[ar-sa]
+name = "Ordo"
+auth = "熙夏"
+descript = "Household assets, warranty cards and recurring bills in one place: warranty countdown, daily cost, receipt attachments, renewal calendar, WeCom/Telegram/Discord/Slack/ntfy reminders. Data stays on your NAS."
+release_note = "1. 首次发布。"
+important = "需要从 TOS 应用中心安装并启用 DockerEngine。"
+
+[he-il]
+name = "Ordo"
+auth = "熙夏"
+descript = "Household assets, warranty cards and recurring bills in one place: warranty countdown, daily cost, receipt attachments, renewal calendar, WeCom/Telegram/Discord/Slack/ntfy reminders. Data stays on your NAS."
+release_note = "1. 首次发布。"
+important = "需要从 TOS 应用中心安装并启用 DockerEngine。"

@@ -9,9 +9,10 @@
 - [x] README 中英文、隐私政策草稿
 - [ ] 用户试用确认：单文件体验版 v3（~/workspace/your_files/ordo-demo-v3.html）已交付，用户尚未确认对号动效与整体体验，确认前不提审
 - [ ] 数据自动化阶段1（AI API 自动同步+CSV 导入）：方案已汇报，用户指出很多无法自动化、像记事本，尚未批准开工，不要默认已批准
-- [ ] Docker Hub 镜像：官方强制镜像托管 Docker Hub、ghcr.io/私有仓库直接拒审（help.terra-master.com Docker Development / Review Standards，2026-12-22 复核），GitHub Actions 只能当构建器、不能替代 Docker Hub 账号。双架构构建推送工作流已备好（.github/workflows/docker-publish.yml，amd64+arm64、固定标签 1.0.0、密钥走 GitHub Secrets）；用户注册 Docker Hub 建公开仓 ordo 并把用户名/令牌填入仓库 Secrets 后手动运行即可推送，再替换 tos-package/docker-compose.yml 中 REPLACE_WITH_DOCKERHUB_IMAGE。后端 6 个测试文件 2026-12-22 16:22 后复跑全过（209 项口径不变）
-- [ ] GitHub/Gitee 公开仓库 + Release 托管上架包（需用户账号）
-- [ ] 包签名（指南第11章，开发者私钥）与 TOSAppSelfTestingTool 自测（无真机未跑）
-- [ ] 真机 TOS 安装/启动/卸载/重启自启验证（无 TNAS 设备）
-- [ ] 隐私政策 URL、支持邮箱、官网字段（提审表单填写）
+- [x] Docker Hub 镜像（2026-12-26 xixia25/ordo:1.0.0 双架构已推并核实）：官方强制镜像托管 Docker Hub、ghcr.io/私有仓库直接拒审（help.terra-master.com Docker Development / Review Standards，2026-12-22 复核），GitHub Actions 只能当构建器、不能替代 Docker Hub 账号。双架构构建推送工作流已备好（.github/workflows/docker-publish.yml，amd64+arm64、固定标签 1.0.0、密钥走 GitHub Secrets）；用户注册 Docker Hub 建公开仓 ordo 并把用户名/令牌填入仓库 Secrets 后手动运行即可推送，再替换 tos-package/docker-compose.yml 中 REPLACE_WITH_DOCKERHUB_IMAGE。后端 6 个测试文件 2026-12-22 16:22 后复跑全过（209 项口径不变）
+- [x] GitHub 公开仓库 github.com/xixia25/ordo + Release v1.0.0 已发布（2026-12-26）；Release 资产须换新包，见审计报告
+- [x] 提审包重打（2026-12-26）：旧 dist 包镜像为占位符已废弃，新打 ordo_x86_64/ordo_aarch64/ordo 三包+sha256 全校验 OK，报告 ~/workspace/proactivity/物序Ordo-提审包审计-2026-12-26.md，未上传
+- [x] 包签名口径核清（2026-12-26 官方 Package Signing）：GPG 为未来计划，现阶段 SHA-256 强制且已齐；仓库账号 2FA 待确认
+- [ ] 真机验证（无 TNAS；官方 Quick Start 说真机推荐但可选，VM/远程测试可替代，不挡提审）
+- [x] 隐私政策 URL https://xixia25.github.io/ordo/privacy.html 已上线，支持邮箱用谷歌邮箱（用户 2026-12-26 定），config help/official 已填
 - [ ] 原创奖励申请表（Incentive-Program 表单邮件）
